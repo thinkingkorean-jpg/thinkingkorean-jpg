@@ -14,6 +14,8 @@ I work in corporate strategy and build AI tools with coding agents. I start from
 
 **Built:** A pipeline in which coding agents share one rulebook and turn a script based on public sources into a finished vertical video, with animated charts, synthetic Korean narration, and subtitles.
 
+![Agents draft a script, I approve it, agents produce the video, then I listen and judge errors. Each fix goes back into the shared rulebook.](workflow.svg)
+
 **Checked:** I approve the script and visual direction before production. Key claims are matched to their sources, and currency conversions and ratios are recalculated.
 
 **Korean narration:** The synthetic voice stumbles in recurring places, such as acronyms before particles, numbers with units, and long loanwords. I listen, judge what went wrong, and have each fix written into the rulebook.
